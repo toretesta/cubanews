@@ -33,15 +33,11 @@ export async function GET(request: NextRequest) {
   }
 
   try {
-    // Step 3: Publish
-    // Set publish_at to now for any scheduled articles
-    await db.execute(
-      new (await import('drizzle-orm')).SQL([
-        `UPDATE articles SET publish_at = NOW() WHERE status = 'scheduled' AND publish_at > NOW()`,
-      ], []),
-    ).catch(() => {
-      // Fallback: use drizzle update
-    });
+    // Step 3: Publish — mark scheduled articles as ready
+    const { sql } = await import('drizzle-orm');
+    await db.update(articles)
+      .set({ publishAt: sql`NOW()` })
+      .where(eq(articles.status, 'scheduled'));
     results.publishing = await runPublishing();
   } catch (error) {
     results.publishingError = error instanceof Error ? error.message : 'Unknown';
