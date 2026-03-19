@@ -1,0 +1,7 @@
+{
+  "site": { "name": "Kuba Reiseführer", "description": "Ihr kompletter Kuba-Reiseführer: Nachrichten, Reisetipps, Kosten und Sicherheit" },
+  "nav": { "home": "Startseite", "travel": "Reisen", "news": "Nachrichten", "guides": "Reiseführer", "costs": "Kosten", "safety": "Sicherheit" },
+  "article": { "readMore": "Weiterlesen", "lastUpdated": "Zuletzt aktualisiert", "shareArticle": "Teilen", "relatedArticles": "Ähnliche Artikel", "tableOfContents": "Inhaltsverzeichnis", "faq": "Häufig gestellte Fragen" },
+  "cta": { "downloadGuide": "Kostenlosen Reiseführer herunterladen", "getItinerary": "PDF-Reiseroute erhalten", "newsletter": "Newsletter abonnieren" },
+  "footer": { "about": "Über uns", "privacy": "Datenschutz", "contact": "Kontakt", "copyright": "Alle Rechte vorbehalten" }
+}

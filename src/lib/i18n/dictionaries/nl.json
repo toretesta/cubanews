@@ -1,0 +1,7 @@
+{
+  "site": { "name": "Cuba Gids", "description": "Uw complete gids voor Cuba: nieuws, reistips, kosten en veiligheid" },
+  "nav": { "home": "Home", "travel": "Reizen", "news": "Nieuws", "guides": "Gidsen", "costs": "Kosten", "safety": "Veiligheid" },
+  "article": { "readMore": "Lees meer", "lastUpdated": "Laatst bijgewerkt", "shareArticle": "Delen", "relatedArticles": "Gerelateerde artikelen", "tableOfContents": "Inhoudsopgave", "faq": "Veelgestelde vragen" },
+  "cta": { "downloadGuide": "Gratis gids downloaden", "getItinerary": "PDF-reisroute ontvangen", "newsletter": "Schrijf je in voor de nieuwsbrief" },
+  "footer": { "about": "Over ons", "privacy": "Privacy", "contact": "Contact", "copyright": "Alle rechten voorbehouden" }
+}

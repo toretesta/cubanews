@@ -1,0 +1,7 @@
+{
+  "site": { "name": "古巴指南", "description": "您的古巴完整指南：新闻、旅行建议、费用和安全" },
+  "nav": { "home": "首页", "travel": "旅行", "news": "新闻", "guides": "指南", "costs": "费用", "safety": "安全" },
+  "article": { "readMore": "阅读更多", "lastUpdated": "最后更新", "shareArticle": "分享", "relatedArticles": "相关文章", "tableOfContents": "目录", "faq": "常见问题" },
+  "cta": { "downloadGuide": "下载免费指南", "getItinerary": "获取PDF行程", "newsletter": "订阅通讯" },
+  "footer": { "about": "关于我们", "privacy": "隐私", "contact": "联系我们", "copyright": "版权所有" }
+}

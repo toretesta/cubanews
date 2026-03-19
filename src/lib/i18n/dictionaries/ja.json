@@ -1,0 +1,7 @@
+{
+  "site": { "name": "キューバガイド", "description": "キューバの完全ガイド：ニュース、旅行のヒント、費用と安全情報" },
+  "nav": { "home": "ホーム", "travel": "旅行", "news": "ニュース", "guides": "ガイド", "costs": "費用", "safety": "安全" },
+  "article": { "readMore": "続きを読む", "lastUpdated": "最終更新日", "shareArticle": "シェア", "relatedArticles": "関連記事", "tableOfContents": "目次", "faq": "よくある質問" },
+  "cta": { "downloadGuide": "無料ガイドをダウンロード", "getItinerary": "PDF旅程を取得", "newsletter": "ニュースレターを購読" },
+  "footer": { "about": "私たちについて", "privacy": "プライバシー", "contact": "お問い合わせ", "copyright": "全著作権所有" }
+}

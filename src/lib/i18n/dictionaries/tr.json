@@ -1,0 +1,7 @@
+{
+  "site": { "name": "Küba Rehberi", "description": "Küba için eksiksiz rehberiniz: haberler, seyahat ipuçları, maliyetler ve güvenlik" },
+  "nav": { "home": "Ana Sayfa", "travel": "Seyahat", "news": "Haberler", "guides": "Rehberler", "costs": "Maliyetler", "safety": "Güvenlik" },
+  "article": { "readMore": "Devamını oku", "lastUpdated": "Son güncelleme", "shareArticle": "Paylaş", "relatedArticles": "İlgili makaleler", "tableOfContents": "İçindekiler", "faq": "Sık sorulan sorular" },
+  "cta": { "downloadGuide": "Ücretsiz rehberi indir", "getItinerary": "PDF güzergahı al", "newsletter": "Bültene abone ol" },
+  "footer": { "about": "Hakkımızda", "privacy": "Gizlilik", "contact": "İletişim", "copyright": "Tüm hakları saklıdır" }
+}

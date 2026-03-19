@@ -1,0 +1,33 @@
+{
+  "site": {
+    "name": "Cuba Guida",
+    "description": "La tua guida completa per Cuba: notizie, consigli di viaggio, costi e sicurezza"
+  },
+  "nav": {
+    "home": "Home",
+    "travel": "Viaggi",
+    "news": "Notizie",
+    "guides": "Guide",
+    "costs": "Costi",
+    "safety": "Sicurezza"
+  },
+  "article": {
+    "readMore": "Leggi di più",
+    "lastUpdated": "Ultimo aggiornamento",
+    "shareArticle": "Condividi",
+    "relatedArticles": "Articoli correlati",
+    "tableOfContents": "Indice",
+    "faq": "Domande frequenti"
+  },
+  "cta": {
+    "downloadGuide": "Scarica la guida gratuita",
+    "getItinerary": "Ottieni l'itinerario PDF",
+    "newsletter": "Iscriviti alla newsletter"
+  },
+  "footer": {
+    "about": "Chi siamo",
+    "privacy": "Privacy",
+    "contact": "Contatti",
+    "copyright": "Tutti i diritti riservati"
+  }
+}
